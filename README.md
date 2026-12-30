@@ -1,5 +1,3 @@
-Full write-up and context: [Portfolio](https://katrina-ihebunezie.forkfolio.dev)
-
 # Gift-Triggered Health Information Contagion Simulation
 This project leverages advanced machine learning models and social network analysis to predict user behaviour/information diffusion patterns across platforms. Using sentiment analysis and logistic regression, this work explores the impact of ideologies, health conditions and social contagion on health information sharing.
 
